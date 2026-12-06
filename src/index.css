@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-cream: #FFF9EF;
+    --bg-lavender: #E9DDFB;
+    --bg-pink: #FFDDE8;
+    --bg-mint: #DDF5E5;
+    --bg-sky: #DDEEFF;
+    --bg-peach: #FFE6D5;
+    --text-ink: #39334D;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FFF9EF;
+    color: #39334D;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .dark body,
+  html.dark body {
+    background-color: #161421;
+    color: #F4F0FA;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes chocolateFall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg) scale(0.9);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(108vh) rotate(360deg) scale(1.05);
+    opacity: 0;
+  }
+}
+
+.animate-chocolate-fall {
+  animation-name: chocolateFall;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  animation-fill-mode: forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-chocolate-fall {
+    animation: none !important;
+  }
+}

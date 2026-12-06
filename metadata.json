@@ -1,0 +1,8 @@
+{
+  "name": "LuminaLearn — Adaptive Quiz & Learning Platform",
+  "description": "AI-powered adaptive educational quiz and learning platform with Random Forest difficulty classification, progress analytics, and achievement celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
